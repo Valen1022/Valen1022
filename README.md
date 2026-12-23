@@ -53,7 +53,7 @@ Technical project roles · Project coordination · Remote freelance · Event wor
 
 - **Promotion Team**, Tarumanagara University *(Nov 2026 - Present)*<br>Presentations and school booths about the university. 5 schools and 1 school counselors' forum (MGBK) so far.
 - **Project Management Intern**, PT Kalbe Farma Tbk (Corporate) *(Feb 2026 - Feb 2027)*<br>Managing project timelines, bridging business and technical teams, creating process flowcharts and coordinating project meetings.
-- - **Project Manager Intern**, WorkToday, Today Group *(Sep 2025 - Dec 2025)*<br>Project planning for new educational products, business requirements and KPIs.
+- **Project Manager Intern**, WorkToday, Today Group *(Sep 2025 - Dec 2025)*<br>Project planning for new educational products, business requirements and KPIs.
 - **Board Game Class Instructor** *(Feb 2024 - Apr 2024)*<br>Gameplay-based activities that build collaboration, critical thinking and problem solving.
 
 ## 🌏 Languages
